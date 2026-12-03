@@ -1,0 +1,71 @@
+/* ================================================== */
+/* VARIABLES DE COULEURS (ACCENT CHANGE PAR EXERCICE) */
+/* ================================================== */
+:root{--encre:#0f172a;--gris:#64748b;--fond:#eef2f6;--carte:#fff;--trait:#d8e0ea;--accent:#0e7c86;--accent-clair:#d9f0f2;--ok:#15803d;--ko:#b91c1c;--alerte:#b45309}
+body.ex2{--accent:#c2410c;--accent-clair:#fde6d8}
+body.ex3{--accent:#5b3fd1;--accent-clair:#e8e3fb}
+
+/* ================================================== */
+/* BASE DE LA PAGE                                     */
+/* ================================================== */
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--encre);font:16px/1.6 "Segoe UI",system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:24px 18px 60px}
+h1{font:700 2.1rem/1.15 Georgia,"Times New Roman",serif;margin:.2em 0 .1em}
+h2{font:700 1.25rem Georgia,serif;margin:0 0 12px}
+.sous-titre{color:var(--gris);margin:0 0 24px}
+
+/* ================================================== */
+/* BARRE DE NAVIGATION ENTRE LES EXERCICES             */
+/* ================================================== */
+nav{display:flex;gap:8px;flex-wrap:wrap;padding:14px 18px;background:var(--encre)}
+nav a{color:#cbd5e1;text-decoration:none;padding:6px 14px;border-radius:999px;font-size:.92rem}
+nav a:hover,nav a.actif{background:var(--accent);color:#fff}
+nav a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ================================================== */
+/* CARTES ET FORMULAIRES                               */
+/* ================================================== */
+.carte{background:var(--carte);border:1px solid var(--trait);border-left:6px solid var(--accent);border-radius:10px;padding:22px;margin-bottom:20px}
+label{display:block;font-weight:600;margin:12px 0 4px}
+input[type=text],input[type=number]{width:100%;padding:11px 12px;border:1px solid var(--trait);border-radius:8px;font:inherit}
+input:focus{border-color:var(--accent)}
+.btn{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:11px 22px;font:600 1rem inherit;cursor:pointer;margin-top:16px}
+.btn:hover{filter:brightness(1.1)}
+.btn.gris{background:#475569}
+
+/* ================================================== */
+/* MESSAGES, BADGES ET STATISTIQUES                    */
+/* ================================================== */
+.msg{padding:12px 16px;border-radius:8px;margin-bottom:16px;font-weight:600}
+.msg.ok{background:#dcfce7;color:var(--ok)}
+.msg.ko{background:#fee2e2;color:var(--ko)}
+.msg.info{background:var(--accent-clair);color:var(--encre)}
+.badge{display:inline-block;padding:4px 14px;border-radius:999px;color:#fff;font-weight:700;background:var(--accent)}
+.badge.ajourne{background:var(--ko)}.badge.passable{background:var(--alerte)}.badge.tres-bien{background:var(--ok)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.stat{background:var(--accent-clair);border-radius:8px;padding:12px 14px}
+.stat b{display:block;font-size:1.35rem}.stat span{color:var(--gris);font-size:.88rem}
+
+/* ================================================== */
+/* TABLEAUX                                            */
+/* ================================================== */
+.defile{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--trait)}
+th{background:var(--accent-clair)}
+td.num,th.num{text-align:right}
+tr.top td{background:#fff7d6;font-weight:600}
+
+/* ================================================== */
+/* SALLE DE CINEMA (EXERCICE 2)                        */
+/* ================================================== */
+.ecran{height:10px;background:var(--accent);border-radius:0 0 80px 80px;margin:0 12% 16px}
+.salle{display:grid;grid-template-columns:repeat(10,1fr);gap:6px}
+.siege{aspect-ratio:1;display:grid;place-items:center;border-radius:6px 6px 3px 3px;font-size:.72rem;background:var(--accent-clair);color:var(--encre)}
+.siege.pris{background:var(--accent);color:#fff}
+
+/* ================================================== */
+/* ADAPTATION AUX PETITS ECRANS                        */
+/* ================================================== */
+@media(max-width:560px){h1{font-size:1.6rem}.salle{grid-template-columns:repeat(6,1fr)}}

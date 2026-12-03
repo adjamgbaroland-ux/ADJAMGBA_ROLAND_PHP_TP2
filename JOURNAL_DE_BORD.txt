@@ -1,0 +1,11 @@
+JOURNAL DE BORD - TP2 PHP - IT 231 (1 page maximum)
+Étudiant : ADJAMGBA Roland
+
+1. DIFFICULTÉS RENCONTRÉES
+(à rédiger avec tes mots : par exemple l'erreur STDIN dans le navigateur, le port WAMP, la gestion de la session)
+
+2. SOLUTIONS APPORTÉES
+(à rédiger)
+
+3. CE QUE J'AI APPRIS
+(à rédiger)
